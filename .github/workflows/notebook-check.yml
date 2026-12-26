@@ -1,0 +1,27 @@
+name: Notebook inspector
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python: ['3.10', '3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test inspector
+        run: python -m unittest -v test_notebook_check
+      - name: Inspect all root notebooks without running cells
+        run: python notebook_check.py . --json > "$RUNNER_TEMP/notebooks.json"
