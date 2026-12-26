@@ -1,8 +1,14 @@
 # Real-world AI and data science notebooks
 
-Explore 26 Jupyter notebooks covering data analysis, machine learning, vision and language models. Use the included Python tool to identify imports and data files before opening a notebook.
+Explore 27 Jupyter notebooks covering data analysis, machine learning, vision and language models. Use the included Python tool to identify imports and data files before opening a notebook.
 
-**Start here** · [Titanic EDA](./Titanic_EDA_Project.ipynb) for exploratory analysis · [Customer segmentation](./5_Smart_Segmentation_Unlocking_Customer_Personas_with_AI%20%281%29.ipynb) for clustering · [Object detection](./11_Real_World_Computer_Vision_Building_a_Object_Detector.ipynb) for vision · [Retrieval-augmented chatbot](./18_Chat_with_Your_Knowledge_Base_Building_a_Powerful_RAG_Chatbot.ipynb) for retrieval
+## Try a chatbot in your browser
+
+[Open the routing lab in Colab](https://colab.research.google.com/github/syedmoazzam786/Real-World-Project/blob/main/Chatbot_Routing_Lab.ipynb) or [read the notebook](./Chatbot_Routing_Lab.ipynb). Run the cells in order. The lab uses ten synthetic English, Hindi and Hinglish messages. No API key, data download or extra Python packages are required. Compare accuracy and automation coverage, then find the cancellation request that goes to the wrong queue.
+
+[Report an example that fails](https://github.com/syedmoazzam786/Real-World-Project/issues/new?title=Routing%20lab%20example&body=Synthetic%20message%3A%20%0AExpected%20route%3A%20%0AObserved%20route%3A%20%0APython%20version%3A%20). Use invented messages only. Please omit customer details, real conversations and API keys.
+
+**More starting points** · [Titanic EDA](./Titanic_EDA_Project.ipynb) for exploratory analysis · [Customer segmentation](./5_Smart_Segmentation_Unlocking_Customer_Personas_with_AI%20%281%29.ipynb) for clustering · [Object detection](./11_Real_World_Computer_Vision_Building_a_Object_Detector.ipynb) for vision · [Retrieval-augmented chatbot](./18_Chat_with_Your_Knowledge_Base_Building_a_Powerful_RAG_Chatbot.ipynb) for retrieval
 
 ## Inspect a notebook offline
 
